@@ -51,9 +51,6 @@ const Header = () => {
               </ul>
 
               <div className="navbarsearch">
-                {/* <div className="icon">
-                  <img src={icon} alt="User" />
-                </div> */}
 
                 <IconButton
                   onClick={() => setOpen(true)}
@@ -70,8 +67,8 @@ const Header = () => {
                     badgeContent={cartItems.length}
                     sx={{
                       "& .MuiBadge-badge": {
-                        backgroundColor: "#f99106", // your custom color
-                        color: "white", // text color inside badge
+                        backgroundColor: "#f99106", 
+                        color: "white", 
                       },
                     }}
                   >
@@ -98,9 +95,6 @@ const Header = () => {
           </div>
 
           <div className="sign">
-            {/* <div className="icon">
-              <img src={icon} alt="User" />
-            </div> */}
 
             <IconButton
               onClick={() => setOpen(true)}
@@ -157,26 +151,4 @@ const Header = () => {
 
 export default Header;
 
-{
-  /* <Box
-                  sx={{
-                    display: "flex",
-                    justifyContent: "space-between",
-                    alignItems: "center",
-                    backgroundColor: "#6a1b9a",
-                    borderRadius: "12px",
-                    padding: { xs: "8px 12px", sm: "12px 20px" },
-                    mb: 4,
-                    boxShadow: "0px 4px 12px rgba(0,0,0,0.2)",
-                  }}
-                >
-                  <IconButton onClick={() => setOpen(true)}>
-                    <Badge badgeContent={cartItems.length} color="secondary">
-                      <ShoppingCartIcon
-                        fontSize="large"
-                        sx={{ color: "white" }}
-                      />
-                    </Badge>
-                  </IconButton>
-                </Box> */
-}
+
